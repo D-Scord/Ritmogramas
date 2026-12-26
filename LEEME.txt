@@ -1,0 +1,41 @@
+RITMOGRAMAS - paquete para instalar como app (PWA)
+Hecho por Dito para mamá
+
+CONTENIDO
+  index.html            el juego completo
+  manifest.webmanifest  nombre, colores e íconos de la app
+  sw.js                 guarda todo en el dispositivo para usarlo sin internet
+  icons/                íconos de la app
+  fonts/                las letras del juego (incluidas, no se descargan)
+
+PASO 1: SUBIRLO A INTERNET (una sola vez, gratis)
+Necesita una dirección que empiece con https:// para poder instalarse.
+Opción más fácil: Netlify Drop
+  1. Entra a https://app.netlify.com/drop
+  2. Descomprime este .zip y arrastra la CARPETA completa a la página.
+  3. Te da una dirección (por ejemplo https://algo.netlify.app). Esa es la de la app.
+Otras opciones: GitHub Pages o Cloudflare Pages (suben la misma carpeta).
+
+PASO 2: INSTALARLA
+  Android (Chrome): abre la dirección > menú de los tres puntos > "Instalar app"
+                    o "Agregar a pantalla principal".
+  iPhone (Safari):  abre la dirección > botón Compartir > "Agregar a pantalla de inicio".
+  Computadora (Chrome o Edge): icono de instalar en la barra de direcciones.
+Ábrela una vez con internet. Después ya funciona sin conexión.
+
+PASO 3: ACTUALIZAR EL JUEGO MÁS ADELANTE
+Cuando haya una versión nueva del juego:
+  1. Reemplaza index.html.
+  2. En sw.js cambia el número de la línea VERSION (por ejemplo "ritmogramas-v2").
+  3. Vuelve a subir la carpeta al mismo sitio.
+La app instalada se actualiza sola la próxima vez que se abra con internet.
+
+PARA PROBAR TEMAS POR FECHA
+Agrega al final de la dirección: #cumple, #navidad, #carnaval, #madre, #todos,
+#anio, #valentin, #danza, #musica o #halloween.
+
+AVISOS
+  - En iPhone, el sonido empieza solo después del primer toque en la pantalla.
+  - En iPhone, si no se abre la app durante varias semanas, el sistema puede borrar
+    el progreso guardado.
+  - Si cambias de dirección web, hay que volver a instalar la app.
